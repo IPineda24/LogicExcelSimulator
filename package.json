@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@types/lodash": "^4.17.24",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.34.4",
+    "lodash": "^4.17.23",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
